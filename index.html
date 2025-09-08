@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamically generate HTML</title>
+  </head>
+  <style>
+    form {
+      padding: 20px;
+    }
+    fieldset {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding: 10px20px;
+      border-radius: 4px;
+
+      legend {
+        font-size: 1.5rem;
+      }
+    }
+    select {
+      flex: 1;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    input[type="submit"] {
+      font-size: 1.5rem;
+      padding: 5px 20px;
+    }
+  </style>
+  <body>
+    <form id="selectForm">
+      <fieldset>
+        <legend>Select-fält</legend>
+        <select name="fruit">
+          <option value="option1">Banan</option>
+          <option value="option2">Nanab</option>
+          <option value="option3">Blåbär</option>
+        </select>
+        <select name="shoppingList">
+          <option value="option1">buy eggs 🥚</option>
+          <option value="option2">get fries 🍟</option>
+          <option value="option3">get fired up 🔥</option>
+          <option value="option4">call the fire department 🧑‍🚒</option>
+        </select>
+        <select name="dogs">
+          <option value="option1">Bulldog</option>
+          <option value="option2">Otherdog</option>
+        </select>
+      </fieldset>
+      <input type="submit" value="Skicka" />
+    </form>
+  </body>
+</html>
