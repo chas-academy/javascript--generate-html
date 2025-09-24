@@ -15,3 +15,5 @@ Lägg till ett `submit`-event på ditt formulär som:
 1. Stoppar sidan från att laddas om
 2. Parsar all formulärdata till ett JavaScript-objekt
 3. Loggar resultatet till konsolen eller visar det på något annat vis
+
+Generera fler `<input>`-taggar med JavaScript.
